@@ -1,34 +1,5 @@
 [
   {
-    "timestamp": "2026-11-26T12:02:03.030Z",
-    "tests": {
-      "load": {
-        "p50": 11,
-        "p90": 14,
-        "p95": 15,
-        "errorRate": 0,
-        "rps": 29.7,
-        "thresholdsPassed": true
-      },
-      "stress": {
-        "p50": 11,
-        "p90": 14,
-        "p95": 15,
-        "errorRate": 0,
-        "rps": 164.4,
-        "thresholdsPassed": true
-      },
-      "soak": {
-        "p50": 11,
-        "p90": 14,
-        "p95": 15,
-        "errorRate": 0,
-        "rps": 27.1,
-        "thresholdsPassed": true
-      }
-    }
-  },
-  {
     "timestamp": "2026-11-27T11:55:28.818Z",
     "tests": {
       "load": {
@@ -865,6 +836,35 @@
         "p95": 28,
         "errorRate": 0,
         "rps": 26.7,
+        "thresholdsPassed": true
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-27T09:59:39.583Z",
+    "tests": {
+      "load": {
+        "p50": 32,
+        "p90": 51,
+        "p95": 52,
+        "errorRate": 0,
+        "rps": 28.5,
+        "thresholdsPassed": true
+      },
+      "stress": {
+        "p50": 47,
+        "p90": 51,
+        "p95": 52,
+        "errorRate": 0,
+        "rps": 151.6,
+        "thresholdsPassed": true
+      },
+      "soak": {
+        "p50": 47,
+        "p90": 52,
+        "p95": 56,
+        "errorRate": 0,
+        "rps": 26,
         "thresholdsPassed": true
       }
     }
